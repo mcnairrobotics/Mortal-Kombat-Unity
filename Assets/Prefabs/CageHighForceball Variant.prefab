@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &908362935482452473
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 3609888665250743820, guid: 589494438195c4640958b4582c397960, type: 3}
+      propertyPath: projectileType
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 4307804663931806993, guid: 589494438195c4640958b4582c397960, type: 3}
+      propertyPath: m_RootOrder
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4307804663931806993, guid: 589494438195c4640958b4582c397960, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 3.5251913
+      objectReference: {fileID: 0}
+    - target: {fileID: 4307804663931806993, guid: 589494438195c4640958b4582c397960, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.447
+      objectReference: {fileID: 0}
+    - target: {fileID: 4307804663931806993, guid: 589494438195c4640958b4582c397960, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 6.540583
+      objectReference: {fileID: 0}
+    - target: {fileID: 4307804663931806993, guid: 589494438195c4640958b4582c397960, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4307804663931806993, guid: 589494438195c4640958b4582c397960, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4307804663931806993, guid: 589494438195c4640958b4582c397960, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4307804663931806993, guid: 589494438195c4640958b4582c397960, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4307804663931806993, guid: 589494438195c4640958b4582c397960, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4307804663931806993, guid: 589494438195c4640958b4582c397960, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4307804663931806993, guid: 589494438195c4640958b4582c397960, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4412251590635736552, guid: 589494438195c4640958b4582c397960, type: 3}
+      propertyPath: m_Name
+      value: CageHighForceball Variant
+      objectReference: {fileID: 0}
+    - target: {fileID: 4412251590635736552, guid: 589494438195c4640958b4582c397960, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 589494438195c4640958b4582c397960, type: 3}

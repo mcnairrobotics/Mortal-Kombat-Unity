@@ -1,0 +1,115 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &2730684036660922217
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 1222495651361919337, guid: 1227a5f7dc2beb94692978cce90d6c95, type: 3}
+      propertyPath: m_Size.x
+      value: 0.34
+      objectReference: {fileID: 0}
+    - target: {fileID: 1222495651361919337, guid: 1227a5f7dc2beb94692978cce90d6c95, type: 3}
+      propertyPath: m_Size.y
+      value: 0.87
+      objectReference: {fileID: 0}
+    - target: {fileID: 1222495651361919337, guid: 1227a5f7dc2beb94692978cce90d6c95, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 0115467cc076db84ea649f71821e561e, type: 3}
+    - target: {fileID: 1222495651361919337, guid: 1227a5f7dc2beb94692978cce90d6c95, type: 3}
+      propertyPath: m_WasSpriteAssigned
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1222495651361919337, guid: 1227a5f7dc2beb94692978cce90d6c95, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 432ed619d83222d40b5d9cca8894282a, type: 2}
+    - target: {fileID: 1222495651361919339, guid: 1227a5f7dc2beb94692978cce90d6c95, type: 3}
+      propertyPath: m_Name
+      value: Reptile
+      objectReference: {fileID: 0}
+    - target: {fileID: 1222495651361919339, guid: 1227a5f7dc2beb94692978cce90d6c95, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1222495651361919342, guid: 1227a5f7dc2beb94692978cce90d6c95, type: 3}
+      propertyPath: m_RootOrder
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1222495651361919342, guid: 1227a5f7dc2beb94692978cce90d6c95, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 14.523971
+      objectReference: {fileID: 0}
+    - target: {fileID: 1222495651361919342, guid: 1227a5f7dc2beb94692978cce90d6c95, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -2.175
+      objectReference: {fileID: 0}
+    - target: {fileID: 1222495651361919342, guid: 1227a5f7dc2beb94692978cce90d6c95, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -1.5763712
+      objectReference: {fileID: 0}
+    - target: {fileID: 1222495651361919342, guid: 1227a5f7dc2beb94692978cce90d6c95, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1222495651361919342, guid: 1227a5f7dc2beb94692978cce90d6c95, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1222495651361919342, guid: 1227a5f7dc2beb94692978cce90d6c95, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1222495651361919342, guid: 1227a5f7dc2beb94692978cce90d6c95, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1222495651361919342, guid: 1227a5f7dc2beb94692978cce90d6c95, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1222495651361919342, guid: 1227a5f7dc2beb94692978cce90d6c95, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1222495651361919342, guid: 1227a5f7dc2beb94692978cce90d6c95, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6066693161364328811, guid: 1227a5f7dc2beb94692978cce90d6c95, type: 3}
+      propertyPath: upCloseMove
+      value: SubzeroIceball
+      objectReference: {fileID: 0}
+    - target: {fileID: 6066693161364328811, guid: 1227a5f7dc2beb94692978cce90d6c95, type: 3}
+      propertyPath: useUpCloseFar
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6066693161364328811, guid: 1227a5f7dc2beb94692978cce90d6c95, type: 3}
+      propertyPath: secondSpecialMoveName
+      value: ReptileForceball
+      objectReference: {fileID: 0}
+    - target: {fileID: 6066693161364328811, guid: 1227a5f7dc2beb94692978cce90d6c95, type: 3}
+      propertyPath: projectileSpecialMoveName
+      value: ScorpionSpear
+      objectReference: {fileID: 0}
+    - target: {fileID: 8083583728061447079, guid: 1227a5f7dc2beb94692978cce90d6c95, type: 3}
+      propertyPath: specialMoves.Array.size
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 8083583728061447079, guid: 1227a5f7dc2beb94692978cce90d6c95, type: 3}
+      propertyPath: 'specialMoves.Array.data[5]'
+      value: 
+      objectReference: {fileID: 11400000, guid: 017b06870b8b39a448441ca05ac1f4a6, type: 2}
+    - target: {fileID: 8083583728061447079, guid: 1227a5f7dc2beb94692978cce90d6c95, type: 3}
+      propertyPath: 'specialMoves.Array.data[6]'
+      value: 
+      objectReference: {fileID: 11400000, guid: c0ec79a3b66bac440b20b0e253cbf046, type: 2}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 1227a5f7dc2beb94692978cce90d6c95, type: 3}

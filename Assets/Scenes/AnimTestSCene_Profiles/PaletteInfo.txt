@@ -1,0 +1,6 @@
+RedToBlue: Johnny Cage, Liu Kang, Jax, Baraka, Smoke
+DarkerShades: Sonya, Reptile, Subzero, Mileena, Jade
+DarkRed: Raiden, Shang Tsung, Kung Lao, Quan Chi, Scorpion
+LighterColors: Kano, Kitana
+
+
