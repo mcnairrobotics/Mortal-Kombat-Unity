@@ -1,7 +1,6 @@
 # Mortal-Kombat-Unity
 A very unique homage to Mortal Kombat 2 in Unity
 
-**
 
 ## TODO
 
@@ -33,6 +32,7 @@ A very unique homage to Mortal Kombat 2 in Unity
 | Noob Saibot | Only one fatal, incomplete character
 ## Move List
 The move list is very similar to MK2 / MK1, but with a few new ones and some differences.
+
 **Scorpion**
 |Move name| Input |
 |--|--|
